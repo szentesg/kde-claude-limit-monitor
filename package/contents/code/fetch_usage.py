@@ -19,7 +19,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-USAGE_URL = os.environ.get("CLAUDE_USAGE_URL", "https://api.anthropic.com/api/oauth/usage")
+USAGE_URL = "https://api.anthropic.com/api/oauth/usage"
 CONFIG_DIR = Path(os.environ.get("CLAUDE_CONFIG_DIR", str(Path.home() / ".claude")))
 CRED_FILE = CONFIG_DIR / ".credentials.json"
 CACHE_DIR = Path(os.environ.get("XDG_CACHE_HOME", str(Path.home() / ".cache"))) / "claude-usage-plasmoid"
@@ -56,6 +56,13 @@ _ = gettext.translation(
 ).gettext
 
 
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    """Az urllib átirányításkor az Authorization fejlécet is továbbküldené."""
+
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
 def emit(ok, data=None, error=None, fetched_at=None):
     print(json.dumps({"ok": ok, "data": data, "error": error, "fetched_at": fetched_at}))
     sys.exit(0)
@@ -71,9 +78,13 @@ def load_cache():
 
 def save_cache(data, ts):
     try:
-        CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        CACHE_DIR.mkdir(mode=0o700, parents=True, exist_ok=True)
         tmp = CACHE_FILE.with_suffix(".tmp")
-        tmp.write_text(json.dumps({"data": data, "fetched_at": ts}))
+        tmp.unlink(missing_ok=True)
+        # Csak a felhasználó olvashatja
+        fd = os.open(tmp, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+        with os.fdopen(fd, "w") as f:
+            json.dump({"data": data, "fetched_at": ts}, f)
         os.replace(tmp, CACHE_FILE)
     except OSError:
         pass
@@ -110,7 +121,7 @@ def main():
         },
     )
     try:
-        with urllib.request.urlopen(req, timeout=15) as resp:
+        with urllib.request.build_opener(NoRedirect).open(req, timeout=15) as resp:
             data = json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
         if exc.code == 401:

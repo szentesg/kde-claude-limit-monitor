@@ -160,6 +160,7 @@ PlasmoidItem {
     ]
 
     toolTipMainText: i18n("Claude Usage")
+    toolTipTextFormat: Text.PlainText
     toolTipSubText: {
         if (!usage)
             return errorText || i18n("Loading…")
@@ -262,6 +263,7 @@ PlasmoidItem {
                     Layout.fillWidth: true
                     PlasmaComponents.Label {
                         text: modelData.label
+                        textFormat: Text.PlainText
                         Layout.fillWidth: true
                         elide: Text.ElideRight
                     }
@@ -305,7 +307,8 @@ PlasmoidItem {
             Layout.fillWidth: true
             visible: root.errorText !== ""
             type: root.stale ? Kirigami.MessageType.Warning : Kirigami.MessageType.Error
-            text: root.errorText + (root.stale ? "\n" + i18n("Showing the last successful data.") : "")
+            // Nincs textFormat tulajdonsága; "<" nélkül biztosan sima szövegként jelenik meg
+            text: root.errorText.replace(/</g, "‹") + (root.stale ? "\n" + i18n("Showing the last successful data.") : "")
         }
 
         RowLayout {
