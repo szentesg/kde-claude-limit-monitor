@@ -12,6 +12,7 @@ and when each one resets.
 The interface is available in English and Hungarian, following your system language.
 
 This is an unofficial community project, not affiliated with or endorsed by Anthropic.
+Using GNOME? See [gnome-claude-limit-monitor](https://github.com/szentesg/gnome-claude-limit-monitor).
 
 > **Before you use it:** this project reads the login token of your Claude subscription from Claude
 > Code. Anthropic's [terms on credential use](https://code.claude.com/docs/en/legal-and-compliance)
@@ -120,6 +121,7 @@ ablakkal (Opus/Sonnet heti limit is, ha a fiókodnál van), a visszaállás idej
 A felület angol és magyar nyelvű, a rendszer nyelvét követi.
 
 Nem hivatalos, közösségi projekt, nem áll kapcsolatban az Anthropickal.
+GNOME-ot használsz? Nézd meg ezt: [gnome-claude-limit-monitor](https://github.com/szentesg/gnome-claude-limit-monitor).
 
 > **Használat előtt:** ez a projekt a Claude-előfizetésed belépési tokenjét olvassa ki a Claude
 > Code-ból. Az Anthropic [erre vonatkozó szabályai](https://code.claude.com/docs/en/legal-and-compliance)
