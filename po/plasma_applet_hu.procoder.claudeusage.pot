@@ -1,0 +1,205 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the claude-usage-plasmoid package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: claude-usage-plasmoid\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-19 20:24+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: package/contents/ui/configGeneral.qml
+msgid "Refresh interval (minutes):"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml
+msgid "On the panel:"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml
+msgid "Show the weekly limit"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml
+msgid "Mini bars below the numbers"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml
+msgid "Yellow from (%):"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml
+msgid "Red from (%):"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "5-hour session"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Weekly – all models"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Weekly – Opus"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Weekly – Sonnet"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Weekly – OAuth apps"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Weekly – Cowork"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgctxt "duration: days, hours"
+msgid "%1d %2h"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgctxt "duration: hours, minutes"
+msgid "%1h %2m"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgctxt "duration: minutes"
+msgid "%1m"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgctxt "Qt date format of the reset time"
+msgid "ddd, MMM d, HH:mm"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Resets soon · %1"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgctxt "%1 is a duration, %2 is a date"
+msgid "Resets in %1 · %2"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgctxt "no script output"
+msgid "empty"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Invalid output from the script: %1"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Unknown error"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Refresh Now"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Usage on claude.ai"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Claude Usage"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Loading…"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgctxt "short panel label: 5 hours"
+msgid "5h"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgctxt "short panel label: week"
+msgid "wk"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Claude usage limits"
+msgstr ""
+
+#: package/contents/ui/main.qml
+#, javascript-format
+msgid "Extra usage enabled: %1% used"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Extra usage enabled"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Showing the last successful data."
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Updated: %1"
+msgstr ""
+
+#: package/contents/ui/main.qml
+msgid "Refresh"
+msgstr ""
+
+#: package/contents/config/config.qml
+msgid "General"
+msgstr ""
+
+#: package/contents/code/fetch_usage.py
+#, python-brace-format
+msgid "{path} not found – log in to Claude Code (claude → /login)."
+msgstr ""
+
+#: package/contents/code/fetch_usage.py
+#, python-brace-format
+msgid "Cannot read the credentials file: {error}"
+msgstr ""
+
+#: package/contents/code/fetch_usage.py
+msgid ""
+"No claude.ai OAuth token – log in to Claude Code with a subscription "
+"account, not an API key."
+msgstr ""
+
+#: package/contents/code/fetch_usage.py
+msgid "The token has expired or is invalid – start claude once to renew it."
+msgstr ""
+
+#: package/contents/code/fetch_usage.py
+msgid "Too many requests (HTTP 429) – increase the refresh interval."
+msgstr ""
+
+#: package/contents/code/fetch_usage.py
+#, python-brace-format
+msgid "The request failed with HTTP {code}."
+msgstr ""
+
+#: package/contents/code/fetch_usage.py
+#, python-brace-format
+msgid "Network error: {error}"
+msgstr ""
+
+#: package/contents/code/fetch_usage.py
+msgid "The server response is not JSON."
+msgstr ""
+
+#: package/contents/code/fetch_usage.py
+msgid "Unexpected response format."
+msgstr ""

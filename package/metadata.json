@@ -1,0 +1,21 @@
+{
+    "KPlugin": {
+        "Id": "hu.procoder.claudeusage",
+        "Name": "Claude Usage",
+        "Name[hu]": "Claude limitek",
+        "Description": "Shows your Claude subscription usage limits (5-hour and weekly) in the panel",
+        "Description[hu]": "Megmutatja a Claude előfizetés 5 órás és heti limitjeinek kihasználtságát a panelen",
+        "Icon": "speedometer",
+        "Authors": [
+            {
+                "Name": "Szentes Gábor"
+            }
+        ],
+        "Version": "1.0.0",
+        "License": "MIT",
+        "Category": "System Information",
+        "Website": "https://procoder.hu"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

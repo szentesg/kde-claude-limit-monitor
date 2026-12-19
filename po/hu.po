@@ -1,0 +1,204 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: claude-usage-plasmoid\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-19 20:24+0100\n"
+"PO-Revision-Date: 2026-12-19 20:30+0100\n"
+"Last-Translator: Gábor Szentes\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: package/contents/ui/configGeneral.qml
+msgid "Refresh interval (minutes):"
+msgstr "Frissítés (perc):"
+
+#: package/contents/ui/configGeneral.qml
+msgid "On the panel:"
+msgstr "A panelen:"
+
+#: package/contents/ui/configGeneral.qml
+msgid "Show the weekly limit"
+msgstr "Heti limit is látszódjon"
+
+#: package/contents/ui/configGeneral.qml
+msgid "Mini bars below the numbers"
+msgstr "Mini sávok a számok alatt"
+
+#: package/contents/ui/configGeneral.qml
+msgid "Yellow from (%):"
+msgstr "Sárga ettől (%):"
+
+#: package/contents/ui/configGeneral.qml
+msgid "Red from (%):"
+msgstr "Piros ettől (%):"
+
+#: package/contents/ui/main.qml
+msgid "5-hour session"
+msgstr "5 órás munkamenet"
+
+#: package/contents/ui/main.qml
+msgid "Weekly – all models"
+msgstr "Heti – összes modell"
+
+#: package/contents/ui/main.qml
+msgid "Weekly – Opus"
+msgstr "Heti – Opus"
+
+#: package/contents/ui/main.qml
+msgid "Weekly – Sonnet"
+msgstr "Heti – Sonnet"
+
+#: package/contents/ui/main.qml
+msgid "Weekly – OAuth apps"
+msgstr "Heti – OAuth appok"
+
+#: package/contents/ui/main.qml
+msgid "Weekly – Cowork"
+msgstr "Heti – Cowork"
+
+#: package/contents/ui/main.qml
+msgctxt "duration: days, hours"
+msgid "%1d %2h"
+msgstr "%1 nap %2 óra"
+
+#: package/contents/ui/main.qml
+msgctxt "duration: hours, minutes"
+msgid "%1h %2m"
+msgstr "%1 óra %2 perc"
+
+#: package/contents/ui/main.qml
+msgctxt "duration: minutes"
+msgid "%1m"
+msgstr "%1 perc"
+
+#: package/contents/ui/main.qml
+msgctxt "Qt date format of the reset time"
+msgid "ddd, MMM d, HH:mm"
+msgstr "MMM d. (ddd) HH:mm"
+
+#: package/contents/ui/main.qml
+msgid "Resets soon · %1"
+msgstr "Hamarosan visszaáll · %1"
+
+#: package/contents/ui/main.qml
+msgctxt "%1 is a duration, %2 is a date"
+msgid "Resets in %1 · %2"
+msgstr "Visszaáll %1 múlva · %2"
+
+#: package/contents/ui/main.qml
+msgctxt "no script output"
+msgid "empty"
+msgstr "üres"
+
+#: package/contents/ui/main.qml
+msgid "Invalid output from the script: %1"
+msgstr "Hibás kimenet a szkripttől: %1"
+
+#: package/contents/ui/main.qml
+msgid "Unknown error"
+msgstr "Ismeretlen hiba"
+
+#: package/contents/ui/main.qml
+msgid "Refresh Now"
+msgstr "Frissítés most"
+
+#: package/contents/ui/main.qml
+msgid "Usage on claude.ai"
+msgstr "Használat a claude.ai-on"
+
+#: package/contents/ui/main.qml
+msgid "Claude Usage"
+msgstr "Claude limitek"
+
+#: package/contents/ui/main.qml
+msgid "Loading…"
+msgstr "Betöltés…"
+
+#: package/contents/ui/main.qml
+msgctxt "short panel label: 5 hours"
+msgid "5h"
+msgstr "5ó"
+
+#: package/contents/ui/main.qml
+msgctxt "short panel label: week"
+msgid "wk"
+msgstr "hét"
+
+#: package/contents/ui/main.qml
+msgid "Claude usage limits"
+msgstr "Claude használati limitek"
+
+#: package/contents/ui/main.qml
+#, javascript-format
+msgid "Extra usage enabled: %1% used"
+msgstr "Extra keret bekapcsolva: %1% felhasználva"
+
+#: package/contents/ui/main.qml
+msgid "Extra usage enabled"
+msgstr "Extra keret bekapcsolva"
+
+#: package/contents/ui/main.qml
+msgid "Showing the last successful data."
+msgstr "A legutóbbi sikeres adat látszik."
+
+#: package/contents/ui/main.qml
+msgid "Updated: %1"
+msgstr "Frissítve: %1"
+
+#: package/contents/ui/main.qml
+msgid "Refresh"
+msgstr "Frissítés"
+
+#: package/contents/config/config.qml
+msgid "General"
+msgstr "Általános"
+
+#: package/contents/code/fetch_usage.py
+#, python-brace-format
+msgid "{path} not found – log in to Claude Code (claude → /login)."
+msgstr "Nincs {path} – jelentkezz be a Claude Code-ba (claude → /login)."
+
+#: package/contents/code/fetch_usage.py
+#, python-brace-format
+msgid "Cannot read the credentials file: {error}"
+msgstr "A hitelesítő fájl nem olvasható: {error}"
+
+#: package/contents/code/fetch_usage.py
+msgid ""
+"No claude.ai OAuth token – log in to Claude Code with a subscription "
+"account, not an API key."
+msgstr ""
+"Nincs claude.ai OAuth token – a Claude Code-ba előfizetéses fiókkal lépj be, "
+"ne API-kulccsal."
+
+#: package/contents/code/fetch_usage.py
+msgid "The token has expired or is invalid – start claude once to renew it."
+msgstr ""
+"A token lejárt vagy érvénytelen – indítsd el egyszer a claude-ot, az "
+"megújítja."
+
+#: package/contents/code/fetch_usage.py
+msgid "Too many requests (HTTP 429) – increase the refresh interval."
+msgstr "Túl sűrű lekérdezés (HTTP 429) – növeld a frissítési időközt."
+
+#: package/contents/code/fetch_usage.py
+#, python-brace-format
+msgid "The request failed with HTTP {code}."
+msgstr "HTTP {code} hiba a lekérdezésnél."
+
+#: package/contents/code/fetch_usage.py
+#, python-brace-format
+msgid "Network error: {error}"
+msgstr "Hálózati hiba: {error}"
+
+#: package/contents/code/fetch_usage.py
+msgid "The server response is not JSON."
+msgstr "A szerver válasza nem JSON."
+
+#: package/contents/code/fetch_usage.py
+msgid "Unexpected response format."
+msgstr "Váratlan formátumú válasz."
