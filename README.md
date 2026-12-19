@@ -7,6 +7,8 @@ right in the panel (`5h 42% · wk 18%`), with small colour-coded bars. Click it 
 view of every limit window, including the weekly Opus/Sonnet limits if your account has them,
 and when each one resets.
 
+![The widget on the panel with the detailed view open (Hungarian interface)](docs/screenshot.png)
+
 The interface is available in English and Hungarian, following your system language.
 
 This is an unofficial community project, not affiliated with or endorsed by Anthropic.
@@ -105,6 +107,8 @@ Free to use, modify and share under the [MIT License](LICENSE).
 A panelen kiírja a Claude előfizetés **5 órás** és **heti** limitjének kihasználtságát
 (`5ó 42% · hét 18%`), színes mini sávval. Kattintásra részletes nézet nyílik az összes
 ablakkal (Opus/Sonnet heti limit is, ha a fiókodnál van), a visszaállás idejével.
+
+![A widget a panelen, megnyitott részletes nézettel](docs/screenshot.png)
 
 A felület angol és magyar nyelvű, a rendszer nyelvét követi.
 
